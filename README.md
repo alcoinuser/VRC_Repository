@@ -1,14 +1,14 @@
 # alcoinuser VPM Repository
 
-VRChat Creator Companion (VCC) / ALCOM 向けの自作 VPM パッケージリポジトリです。
+VRChat Creator Companion (VCC) / ALCOM 向けの自作 VPM パッケージリポジトリです（GitHub Pages 設定不要）。
 
-## VPM リポジトリの追加方法
+## ALCOM / VCC への追加方法
 
-- **ワンクリック追加ページ**：https://alcoinuser.github.io/VRC_Repository/
-- **VPM リポジトリ URL（ALCOM / VCC の「リポジトリを追加」に貼り付け）**：
-  ```
-  https://alcoinuser.github.io/VRC_Repository/index.json
-  ```
+ALCOM または VCC の **「リポジトリを追加 (Add Repository)」** に以下の URL を貼り付けてください：
+
+```
+https://raw.githubusercontent.com/alcoinuser/VRC_Repository/main/index.json
+```
 
 ---
 
@@ -36,4 +36,4 @@ VRChat アバター改変時のマテリアル複製・独立化と未使用ク�
 
 1. 更新したいパッケージの `Packages/<package-id>/package.json` の `"version"` を上げる（例：`1.0.0` → `1.0.1`）
 2. `main` ブランチへコミット＆プッシュする
-3. GitHub Actions（`Publish VPM Packages & Listing`）が自動で ZIP ビルド → GitHub Releases 作成 → GitHub Pages の `index.json` 更新まで完了します。
+3. GitHub Actions（`Publish VPM Packages`）が自動で ZIP ビルド → GitHub Releases 作成 → `index.json` 自動更新まで完了します。

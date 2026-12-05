@@ -1,0 +1,68 @@
+{
+  "name": "alcoinuser VPM Repository",
+  "author": "alcoinuser",
+  "url": "https://raw.githubusercontent.com/alcoinuser/VRC_Repository/main/index.json",
+  "id": "com.alcoinuser.vpm-repo",
+  "packages": {
+    "com.alcoinuser.avatar-material-manager": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.alcoinuser.avatar-material-manager",
+          "displayName": "Avatar Material Manager",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "選択したアバターのマテリアルを一括複製・独立化し、未使用になった生成マテリアルをワンクリックでクリーンアップできる Unity / VRChat エディタツール",
+          "author": {
+            "name": "alcoinuser",
+            "url": "https://github.com/alcoinuser"
+          },
+          "license": "MIT",
+          "keywords": [
+            "vrchat",
+            "vrc",
+            "avatar",
+            "material",
+            "editor",
+            "utility",
+            "vpm"
+          ],
+          "vpmDependencies": {},
+          "url": "https://github.com/alcoinuser/VRC_Repository/releases/download/com.alcoinuser.avatar-material-manager-v1.0.0/com.alcoinuser.avatar-material-manager-1.0.0.zip",
+          "documentationUrl": "https://github.com/alcoinuser/VRC_Repository#avatar-material-manager",
+          "changelogUrl": "https://github.com/alcoinuser/VRC_Repository/releases",
+          "zipSHA256": "52ebbb5d367a702b45a76a2816c27a4810b1ee8416add8f64f0f91be3f781ba0"
+        }
+      }
+    },
+    "com.alcoinuser.vrc-hose-water": {
+      "versions": {
+        "1.0.0": {
+          "name": "com.alcoinuser.vrc-hose-water",
+          "displayName": "VRC Hose Water",
+          "version": "1.0.0",
+          "unity": "2022.3",
+          "description": "VRChat PC向け 7レイヤー構成リアルホース水パーティクル＆一括カラー・サイズカスタムツール（ランタイムスクリプト不要・VR両目描画対応）",
+          "author": {
+            "name": "alcoinuser",
+            "url": "https://github.com/alcoinuser"
+          },
+          "license": "MIT",
+          "keywords": [
+            "vrchat",
+            "vrc",
+            "particle",
+            "water",
+            "hose",
+            "vfx",
+            "vpm"
+          ],
+          "vpmDependencies": {},
+          "url": "https://github.com/alcoinuser/VRC_Repository/releases/download/com.alcoinuser.vrc-hose-water-v1.0.0/com.alcoinuser.vrc-hose-water-1.0.0.zip",
+          "documentationUrl": "https://github.com/alcoinuser/VRC_Repository#vrc-hose-water",
+          "changelogUrl": "https://github.com/alcoinuser/VRC_Repository/releases",
+          "zipSHA256": "c0cca808b264ef9126489c4f370a9e12ef737f56afef98e3915e733427b4f83c"
+        }
+      }
+    }
+  }
+}
