@@ -1,0 +1,7 @@
+dist/
+public/
+existing_index.json
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

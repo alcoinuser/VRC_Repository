@@ -1,0 +1,25 @@
+{
+  "name": "com.alcoinuser.avatar-material-manager",
+  "displayName": "Avatar Material Manager",
+  "version": "1.0.0",
+  "unity": "2022.3",
+  "description": "選択したアバターのマテリアルを一括複製・独立化し、未使用になった生成マテリアルをワンクリックでクリーンアップできる Unity / VRChat エディタツール",
+  "author": {
+    "name": "alcoinuser",
+    "url": "https://github.com/alcoinuser"
+  },
+  "license": "MIT",
+  "keywords": [
+    "vrchat",
+    "vrc",
+    "avatar",
+    "material",
+    "editor",
+    "utility",
+    "vpm"
+  ],
+  "vpmDependencies": {},
+  "url": "https://github.com/alcoinuser/VRC_Repository/releases/download/com.alcoinuser.avatar-material-manager-v1.0.0/com.alcoinuser.avatar-material-manager-1.0.0.zip",
+  "documentationUrl": "https://github.com/alcoinuser/VRC_Repository#avatar-material-manager",
+  "changelogUrl": "https://github.com/alcoinuser/VRC_Repository/releases"
+}
